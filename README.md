@@ -3,21 +3,22 @@
   <img alt="github stats" height="150px" src="https://github-readme-stats.vercel.app/api?username=y0under&theme=dracula&show_icons=ture" />
 </p>
 
-## skill
+## Skills
 
-- C/C++ 5 years experience(work: 2 years, private: 3 years)
+- C/C++ 6 years experience(work: 3 years, private: 3 years)
 - C# 1.5 years experience(work: 1.5 years)
+- Haskell 1.5 years experience for proving termination with term rewriting systems
 
-## certification
+## Certification Exams
 
 - Bachelor of Computer Science
 - IPA: Fundamental Information Technology Engineer Examination (基本情報技術者)
 - IPA: Applied Information Technology Engineer Examination (応用情報技術者)
 
-## interest
+## Interest
 
-- Termination
-- Haskell
+- computer graphics with Vulkan
+- real-time rendering
  
 <!--
 **y0under/y0under** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
