@@ -5,13 +5,16 @@
 
 ## Skills
 
-- C/C++ 6 years experience(work: 3 years, private: 3 years)
+- C/C++ 6.5 years experience(work: 3.5 years, private: 3 years)
 - C# 1.5 years experience(work: 1.5 years)
 - Haskell 1.5 years experience for proving termination with term rewriting systems
 
-## Certification Exams
+## Education
 
 - Bachelor of Computer Science
+
+## Certifications
+
 - IPA: Fundamental Information Technology Engineer Examination (基本情報技術者)
 - IPA: Applied Information Technology Engineer Examination (応用情報技術者)
 
